@@ -17,12 +17,12 @@ To install the mod, you must install BepInEx, AP mod, and the AP world.
   4. Check into the `BepInEx` folder if it contains the `plugins` folder. If it does then you're done with this part.
 
  ## Installing the mod
-  1. Install the `CMS2018Archipelago` Zip file from this link: 
+  1. Install the `CMS2018Archipelago` Zip file from this link: https://github.com/PETR0S2/Car-Mechanic-Simulator-2018-Archipelago-Mod/releases/tag/1.0.0
   2. Export the `CMS2018Archipelago` file in the `plugins` folder.
   3. Open the game, start a new game, and click `Esc`, if there's a new button called Archipelago then you're done with the whole installation!
 
  ## Installing the AP world (This is highly optional and isn't required, however if you want to create your own profiles then follow this proccess as well)
-  1. Install the AP world from this link:
+  1. Install the AP world from this link: https://github.com/PETR0S2/Car-Mechanic-Simulator-2018-Archipelago-Mod/releases/tag/1.0.0
   2. double click the AP world, it will install the custom world and you're done.
 
 ## Connecting
