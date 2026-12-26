@@ -27,4 +27,4 @@ To install the mod, you must install BepInEx, AP mod, and the AP world.
 
 ## Connecting
 
-When you start a new game and click `Esc`, there will be a new button called Archipelago, there you put the important things to connect into the multi-world. Once connected you will see the goal/checks available, if you see it then you should be done and are ready for the!
+When you start a new game and click `Esc`, there will be a new button called Archipelago, there you put the important things to connect into the multi-world. Once connected you will see the goal/checks available, if you see it then you should be done and are ready for the randomizer!
